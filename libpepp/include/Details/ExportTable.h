@@ -1,7 +1,7 @@
 #pragma once
 #include <vector>
 #include <string>
-#include <function>
+#include <functional>
 #include <windows.h>
 
 #include "../libpepp.h"
@@ -18,11 +18,11 @@ namespace libpepp {
 			};
 
 			explicit
-				ExportTable() = default;
+				ExportTable() = delete;
 
 			explicit
 				ExportTable(
-					Pe& file
+					Pe& pe
 				);
 
 			void
